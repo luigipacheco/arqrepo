@@ -1,0 +1,8 @@
+import type { Metadata } from "next";
+import SignIn from "@/components/sign-in";
+
+export const metadata: Metadata = { title: "Sign in" };
+
+export default function Login() {
+  return <><h1 className="title">Sign in</h1><SignIn /></>;
+}
